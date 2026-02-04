@@ -28,7 +28,9 @@ public final class ResidueVolumeCache {
 	static {
 		String[] resNames = {"ALA", "ARG", "ASN", "ASP", "CYS", "GLN", "GLU", "GLY", "HIS", "ILE", "LEU", "LEU", "LYS", "MET", "MSE",
 				"PHE", "PRO", "SER", "THR", "TRP", "TYR", "VAL", "A", "T", "C", "G", "U", "I", "DA", "DT", "DG", "DC", "DU", "DI",
-//				"H", "C", "N", "O", "F", "P", "CL", "CU"
+				// Atomic elements for small molecule support (use "C_" for carbon to avoid conflict with cytosine "C")
+				"H", "C_", "N", "O", "S", "F", "P", "CL", "BR", "B", "SI", "SE", "ZN", "FE", "MG", "CU"
+				// Note: "I" conflicts with inosine, "CA" conflicts with calcium - use context appropriately
 		};
 
 		Map<String, Double> refWeight = new HashMap<>(resNames.length);

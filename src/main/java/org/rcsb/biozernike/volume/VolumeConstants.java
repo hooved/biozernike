@@ -34,14 +34,26 @@ public class VolumeConstants {
 		residueRadius.put("VAL", 2.351359 * coef);
 
 
-//		residueRadius.put("H", 1.2);
-//		residueRadius.put("C", 1.7);
-//		residueRadius.put("N", 1.55);
-//		residueRadius.put("O", 1.52);
-//		residueRadius.put("F", 1.47);
-//		residueRadius.put("P", 1.8);
-//		residueRadius.put("CL", 1.75);
-//		residueRadius.put("CU", 1.4);
+		// Atomic radii (vdW) for small molecule support
+		// Note: "C_" used for carbon to avoid conflict with cytosine "C"
+		// Note: "I" (iodine) would conflict with inosine - not included, use inosine entry or extend if needed
+		// Note: "CA" (calcium) conflicts with nothing here but be aware in protein context CA=alpha carbon
+		residueRadius.put("H", 1.20 * coef);
+		residueRadius.put("C_", 1.70 * coef);
+		residueRadius.put("N", 1.55 * coef);
+		residueRadius.put("O", 1.52 * coef);
+		residueRadius.put("S", 1.80 * coef);
+		residueRadius.put("F", 1.47 * coef);
+		residueRadius.put("P", 1.80 * coef);
+		residueRadius.put("CL", 1.75 * coef);
+		residueRadius.put("BR", 1.85 * coef);
+		residueRadius.put("B", 1.92 * coef);
+		residueRadius.put("SI", 2.10 * coef);
+		residueRadius.put("SE", 1.90 * coef);
+		residueRadius.put("ZN", 1.39 * coef);
+		residueRadius.put("FE", 1.52 * coef);
+		residueRadius.put("MG", 1.73 * coef);
+		residueRadius.put("CU", 1.40 * coef);
 
 		residueRadius.put("A", 4.333750 * coef);
 		residueRadius.put("T", 3.700942 * coef);
@@ -79,14 +91,23 @@ public class VolumeConstants {
 		residueWeight.put("VAL", 178.12654);
 
 
-//		residueWeight.put("H", 1.0);
-//		residueWeight.put("C", 12.0);
-//		residueWeight.put("N", 14.0);
-//		residueWeight.put("O", 16.0);
-//		residueWeight.put("F", 19.0);
-//		residueWeight.put("P", 31.0);
-//		residueWeight.put("CL", 35.45);
-//		residueWeight.put("CU", 63.55);
+		// Atomic weights for small molecule support
+		residueWeight.put("H", 1.008);
+		residueWeight.put("C_", 12.011);
+		residueWeight.put("N", 14.007);
+		residueWeight.put("O", 15.999);
+		residueWeight.put("S", 32.06);
+		residueWeight.put("F", 18.998);
+		residueWeight.put("P", 30.974);
+		residueWeight.put("CL", 35.45);
+		residueWeight.put("BR", 79.904);
+		residueWeight.put("B", 10.81);
+		residueWeight.put("SI", 28.085);
+		residueWeight.put("SE", 78.971);
+		residueWeight.put("ZN", 65.38);
+		residueWeight.put("FE", 55.845);
+		residueWeight.put("MG", 24.305);
+		residueWeight.put("CU", 63.546);
 
 		residueWeight.put("A", 409.12186);
 		residueWeight.put("T", 379.11264);
